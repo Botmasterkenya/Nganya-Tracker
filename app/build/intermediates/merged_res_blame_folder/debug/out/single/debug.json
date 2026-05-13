@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_bg_status_pill.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/bg_status_pill.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_dot_gray.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/dot_gray.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_ic_close.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_bg_drag_handle.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/bg_drag_handle.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/layout_bottom_sheet_nganya.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/layout/bottom_sheet_nganya.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_dot_green.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/dot_green.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/drawable_ic_search.xml.flat",
+        "source": "com.nganya.passenger.app-main-39:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.passenger.app-merged_res-37:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.nganya.passenger.app-main-39:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    }
+]

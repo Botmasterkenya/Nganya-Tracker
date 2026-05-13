@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "766756146723",
+    "project_id": "nganyatracker",
+    "storage_bucket": "nganyatracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766756146723:android:ba8920489a1a875f566b96",
+        "android_client_info": {
+          "package_name": "com.nganya.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-PAzvN6xmaeDgQdLiiwEdMvisjqZF9no"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766756146723:android:b488201f22a559aa566b96",
+        "android_client_info": {
+          "package_name": "com.nganya.passenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-PAzvN6xmaeDgQdLiiwEdMvisjqZF9no"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
