@@ -1,0 +1,4 @@
+com.nganya.passenger.test.app-androidTest-0 /home/tee/Downloads/nganya-passenger/app/build/generated/res/resValues/androidTest/debug
+com.nganya.passenger.test.app-mergeDebugAndroidTestResources-1 /home/tee/Downloads/nganya-passenger/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.nganya.passenger.test.app-mergeDebugAndroidTestResources-2 /home/tee/Downloads/nganya-passenger/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.nganya.passenger.test.app-merged_res-3 /home/tee/Downloads/nganya-passenger/app/build/intermediates/merged_res/debugAndroidTest

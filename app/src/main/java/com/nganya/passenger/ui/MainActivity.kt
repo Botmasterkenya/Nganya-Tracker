@@ -34,9 +34,8 @@ class MainActivity : AppCompatActivity() {
     private var allVehicles = listOf<Vehicle>()
 
     // ── Replace this with your MapTiler API key ────────────────────────────────
-    private val MAPTILER_KEY = "YOUR_MAPTILER_API_KEY"
+    private val MAPTILER_KEY = "AXSTP3bD23hAG8TMwvJO"
     private val MAP_STYLE_URL = "https://api.maptiler.com/maps/streets/style.json?key=$MAPTILER_KEY"
-
     private val locationPermissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) {}

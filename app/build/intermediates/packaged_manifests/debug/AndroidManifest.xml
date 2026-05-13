@@ -37,7 +37,6 @@
         android:label="Nganya Tracker"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:testOnly="true"
         android:theme="@style/Theme.NganyaPassenger" >
         <activity
             android:name="com.nganya.passenger.ui.MainActivity"
